@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # SpotX-Bash x aimods launcher.
 #
-#   bash <(curl -sSL https://raw.githubusercontent.com/OWNER/spotx-bashxaimods-run/main/run.sh) [flags]
-#   curl -sSL https://raw.githubusercontent.com/OWNER/spotx-bashxaimods-run/main/run.sh | bash -s -- [flags]
+#   bash <(curl -sSL https://raw.githubusercontent.com/AMStore-na/spotx-bashxaimods-run/main/run.sh) [flags]
+#   curl -sSL https://raw.githubusercontent.com/AMStore-na/spotx-bashxaimods-run/main/run.sh | bash -s -- [flags]
 #
 # Downloads the latest SpotX-Bash x aimods build, checks its signature against the public key
 # below, then runs it with the given flags (the same flags as SpotX-Bash).
@@ -12,7 +12,7 @@
 main() {
   local base="${SPOTX_AIMODS_BASE:-https://REPLACE-WITH-YOUR-SERVER/spotx}"
   local signer='spotx-aimods'
-  local pubkey='REPLACE-WITH-THE-SIGNING-PUBLIC-KEY'
+  local pubkey='ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO99ZpToJoKvw3pBgcwISC8nz/SBTYjZrPtuZMNP+Ptq'
   local red='\033[0;31m' clr='\033[0m' tmp build rc
 
   fail() { printf "\n${red}Error:${clr} %s\n\n" "$1" >&2; exit 1; }
