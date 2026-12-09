@@ -2,6 +2,7 @@ name: Tests
 
 on:
   push:
+    branches: [main]   # the dist branch only holds published builds
   pull_request:
   workflow_dispatch:
 

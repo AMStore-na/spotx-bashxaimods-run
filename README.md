@@ -18,7 +18,7 @@ Use `--help` to list them.
 
 ## What it does
 
-1. Downloads the latest build from the update server.
+1. Downloads the latest build from the `dist` branch of this repository.
 2. Checks its signature against the public key written in `run.sh`. **If the check fails, nothing is run.**
 3. Runs it with your flags.
 
