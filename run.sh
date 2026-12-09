@@ -10,7 +10,7 @@
 # Everything is inside main(), called on the last line: an interrupted download runs nothing.
 
 main() {
-  local base="${SPOTX_AIMODS_BASE:-https://REPLACE-WITH-YOUR-SERVER/spotx}"
+  local base="${SPOTX_AIMODS_BASE:-https://aimodsitalia.store/spotx}"
   local signer='spotx-aimods'
   local pubkey='ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO99ZpToJoKvw3pBgcwISC8nz/SBTYjZrPtuZMNP+Ptq'
   local red='\033[0;31m' clr='\033[0m' tmp build rc
