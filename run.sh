@@ -12,7 +12,7 @@
 main() {
   local base="${SPOTX_AIMODS_BASE:-https://raw.githubusercontent.com/AMStore-na/spotx-bashxaimods-run/refs/heads/dist}"
   local signer='spotx-aimods'
-  local pubkey='ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO99ZpToJoKvw3pBgcwISC8nz/SBTYjZrPtuZMNP+Ptq'
+  local pubkey='ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIseWGqvImYA1rgRBLBFOm22Ti+B4WNlxiZU2e5QtBIA'
   local red='\033[0;31m' clr='\033[0m' tmp build rc
 
   fail() { printf "\n${red}Error:${clr} %s\n\n" "$1" >&2; exit 1; }
